@@ -5,6 +5,10 @@ Project Overview
 
     This project presents a comprehensive HR Analytics Dashboard built using Tableau. The primary goal is to provide HR managers and executives with actionable insights into workforce dynamics, employee attrition, and demographic distributions. By visualizing key metrics, the dashboard helps in identifying patterns that contribute to employee turnover and assists in data-driven workforce planning.
 
+Dashboard Veiw 
+
+You can check the video of dashbaord - https://drive.google.com/file/d/16vnBKNJhS1plWUfjxJtyEzyJTeHx31EK/view?usp=drive_link
+
 Key Metrics & Features
 
     Workforce Summary: Real-time tracking of Active Employees (8,508) vs. Terminated Employees (442).
@@ -55,5 +59,4 @@ Workforce Diversity:
 
     The dashboard highlights a balanced gender distribution across most departments, with specific concentrations of expertise in the 25–44 age bracket.
 
-
-
+Contact :- Masharat Mujavar Aspiring Data Analyst Skilled in Power BI, SQL, Excel, Python Linkedin Profile - www.linkedin.com/in/masharat-mujavar-analytics Gmail Id - masaratmujavar09@gmail.com
